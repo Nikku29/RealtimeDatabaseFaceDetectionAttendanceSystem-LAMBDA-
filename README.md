@@ -12,7 +12,7 @@ The use of Firebase allows for real-time synchronization and data management acr
 
 ## Author
 
-- [Nikhil Shukla](https://github.com/nikhil-shuklaa)
+- [Nikhil Sharma](https://github.com/Nikku29)
 
 
 ## Libraries Used 
@@ -37,7 +37,7 @@ firebase-admin
 
 ## License
 
-[MIT - Copyright (c) 2023 Nikhil Shukla](https://github.com/nikhil-shuklaa/RealtimeDatabaseFaceDetectionAttendanceSystem-LAMBDA/blob/main/LICENSE)
+[MIT - Copyright (c) 2023 Nikhil Sharma](LICENSE)
 
 
 ## Features
@@ -53,7 +53,7 @@ firebase-admin
 Install RealtimeDatabaseFaceDetectionAttendanceSystem-LAMBDA with this command
 
 ```bash
-  git clone https://github.com/nikhil-shuklaa/RealtimeDatabaseFaceDetectionAttendanceSystem-LAMBDA
+  git clone https://github.com/Nikku29/RealtimeDatabaseFaceDetectionAttendanceSystem-LAMBDA
 
 ```
     

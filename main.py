@@ -11,7 +11,7 @@ from firebase_admin import storage
 import numpy as np
 from datetime import datetime
 
-#MADE BY @nikhil-shuklaa With ❤️
+#MADE BY Nikhil Sharma With ❤️
 
 cred = credentials.Certificate("serviceAccountKey.json") #PASTE YOUR DATABASE API PATH HERE 
 firebase_admin.initialize_app(cred,{
